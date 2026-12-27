@@ -1,0 +1,14 @@
+name: tree
+on:
+  push: { paths: [.github/workflows/tree.yml] }
+  schedule: [{ cron: "7 * * * *" }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tree:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sushantshetty09/gittreely@v1
+        with:
+          outputs: tree.svg?utc=5.5
