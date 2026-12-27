@@ -1,84 +1,51 @@
 <h1 align="center">Hi 👋, I'm Sushant Shetty</h1>
+<h3 align="center">Full-stack developer and AI builder from India 🇮🇳</h3>
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sushantshetty09&label=Profile%20views&color=3fb950&style=flat" alt="profile views" />
+  <a href="https://www.linkedin.com/in/sushant-shetty-083678330"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:sushantshetty09@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=sushantshetty09&label=Profile%20views&color=3fb950&style=flat-square" alt="Profile views">
 </p>
 
-<h3 align="center">A Passionate Full-Stack Developer & AI Builder from India 🇮🇳</h3>
+- 🎓 Third-year **CSE student at Atria Institute of Technology**, building production-grade apps, not just tutorials
+- 🔭 Working on **full-stack apps, Flutter apps and RAG pipelines**
+- 🌱 Learning **LLM fine-tuning, Django, FastAPI, LangChain and system design**
+- 🎯 Open to **Full Stack / SDE roles**
+- 💬 Ask me about **full-stack development, AI integration, machine learning or real-time systems**
+- 📫 Reach me at **sushantshetty09@gmail.com**
 
-
-
-
-- 🚀 Third-year **CSE @ Atria Institute of Technology**, working as a full-stack developer & production-grade apps, not just tutorials
-  
-- 🔭 I'm currently working on **Full-Stack Applications, Flutter Applications & building RAG Pipelines**
-
-- 🌱 I'm currently learning **RAG, LLMs, Django, FastAPI, LangChain, and System Design**
-
-- 👨‍💻 All of my projects are available at **https://github.com/sushantshetty09**
-
-- 🌱 Currently deepening **backend architecture, scalable systems, and RAG / LLM fine-tuning**
-  
-- 💻 All projects open-source on [GitHub](https://github.com/sushantshetty09) — code first, talk second
-  
-- 🎯 Open to **Full Stack / SDE roles** — ask me about full-stack development, AI integration, or real-time systems
-
-- 💬 Always excited to talk about **Machine Learning, Web Development, AI, and building scalable applications**
-  
-- 📫 Reach out to me at **sushantshetty09@gmail.com**
-
----
-
-
-
----
-
-## 📊 GitHub Stats
+## 🌳 My contribution tree
 
 <div align="center">
 
+<a href="https://github-contribution-tree.vercel.app"><img src="https://github-contribution-tree.vercel.app/sushantshetty09" width="100%" alt="My GitHub contribution tree: one branch for each language, with leaves for my commits"></a>
 
-<img src="https://streak-stats.demolab.com?user=sushantshetty09&hide_border=true&background=0d1117&ring=3fb950&fire=f78166&currStreakLabel=3fb950&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" alt="GitHub streak" />
+I built this. Each branch is a language I use, and the leaves are my commits.
+
+### [🌱 Grow your own tree](https://github-contribution-tree.vercel.app)
 
 </div>
 
----
+It's free and there's no sign-in. Type your username on the site, or paste this line into your profile README and change `YOUR-NAME`:
 
-## 📈 Activity
+```markdown
+[![My contribution tree](https://github-contribution-tree.vercel.app/YOUR-NAME)](https://github-contribution-tree.vercel.app)
+```
 
-<div align="center">
+If you use it, a ⭐ on [the project](https://github.com/sushantshetty09/GitHub-Contribution-Tree) helps other people find it.
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sushantshetty09&theme=github-compact&bg_color=0d1117&color=3fb950&line=f78166&point=ffffff&area=true&area_color=238636&hide_border=true)
-
-</div>
-
----
-
-## 🐍 Contribution Grid
+## 📊 GitHub activity
 
 <div align="center">
 
- <picture>
+<img src="https://streak-stats.demolab.com?user=sushantshetty09&hide_border=true&background=0d1117&ring=3fb950&fire=f78166&currStreakLabel=3fb950&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" alt="GitHub streak">
+
+<br><br>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sushantshetty09/sushantshetty09/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sushantshetty09/sushantshetty09/output/github-contribution-grid-snake.svg">
   <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/sushantshetty09/sushantshetty09/output/github-contribution-grid-snake-dark.svg">
 </picture>
 
-</div> 
-
----
-
-
-## 🔗 Connect with Me
-
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sushant-shetty-083678330">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:sushantshetty09@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/sushantshetty09">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+</div>
