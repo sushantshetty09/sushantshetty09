@@ -1,3 +1,3 @@
-### My contribution tree
+### My Gittreely tree
 
-[![My contribution tree](https://github-contribution-tree.vercel.app/sushantshetty09?utc=5.5)](https://github-contribution-tree.vercel.app)
+[![My Gittreely tree](https://raw.githubusercontent.com/sushantshetty09/sushantshetty09/gittreely-output/tree.svg)](https://sushantshetty09.github.io/gittreely/sushantshetty09)
