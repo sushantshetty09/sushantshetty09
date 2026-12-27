@@ -2,13 +2,13 @@
 <h3 align="center">Full-stack developer and AI builder from India 🇮🇳</h3>
 
 <p align="center">
-  <a href="https://sushantshetty.netlify.app"><img src="https://img.shields.io/badge/Portfolio-3fb950?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio"></a>
+  <!-- <a href="https://sushantshetty.netlify.app"><img src="https://img.shields.io/badge/Portfolio-3fb950?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio"></a> -->
   <a href="https://www.linkedin.com/in/sushant-shetty-083678330"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:sushantshetty09@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=sushantshetty09&label=Profile%20views&color=3fb950&style=flat-square" alt="Profile views">
 </p>
 
-- 🎓 Third-year **CSE student at Atria Institute of Technology**, building production-grade apps, not just tutorials
+<!-- - 🎓 Third-year **CSE student at Atria Institute of Technology**, building production-grade apps, not just tutorials
 - 🔭 Working on **full-stack apps, Flutter apps and RAG pipelines**
 - 🌱 Learning **LLM fine-tuning, Django, FastAPI, LangChain and system design**
 - 🎯 Open to **Full Stack / SDE roles**
@@ -25,29 +25,26 @@
 | [**Hearing Aid**](https://github.com/sushantshetty09/HearingAid) | Turns an Android phone and headphones into a real-time hearing assistant with noise cancellation | Kotlin |
 | [**Earthworm**](https://github.com/sushantshetty09/earthworm) | Finds plant and fruit diseases from a photo and suggests treatment to farmers | React, Node.js, MongoDB, Gemini |
 
-[See all my repositories](https://github.com/sushantshetty09?tab=repositories)
+[See all my repositories](https://github.com/sushantshetty09?tab=repositories) -->
 
-## 🌳 My contribution tree
+## 🌳 My Gittreely tree
 
-<div align="center">
 
-<a href="https://github-contribution-tree.vercel.app"><img src="https://github-contribution-tree.vercel.app/sushantshetty09?utc=5.5" width="100%" alt="My GitHub contribution tree: one branch for each language, with leaves for my commits"></a>
 
-Each branch is a language I use, and the leaves are my commits. It updates by itself.
+[![My Gittreely tree](https://raw.githubusercontent.com/sushantshetty09/sushantshetty09/gittreely-output/tree.svg)](https://sushantshetty09.github.io/gittreely/sushantshetty09)
 
-### [🌱 Grow your own tree](https://github-contribution-tree.vercel.app)
 
 </div>
 
 It's free and there's no sign-in. Type your username on the site and choose **Add to my README**, or paste this line yourself and change `YOUR-NAME`:
 
 ```markdown
-[![My contribution tree](https://github-contribution-tree.vercel.app/YOUR-NAME)](https://github-contribution-tree.vercel.app)
+[![My Gittreely tree](https://sushantshetty09.github.io/gittreely/sushantshetty09)]
 ```
 
-If you use it, a ⭐ on [the project](https://github.com/sushantshetty09/GitHub-Contribution-Tree) helps other people find it.
+If you use it, a ⭐ on [the project](https://github.com/sushantshetty09/gittreely) helps other people find it.
 
-## 📊 GitHub activity
+<!-- ## 📊 GitHub activity
 
 <div align="center">
 
@@ -61,4 +58,4 @@ If you use it, a ⭐ on [the project](https://github.com/sushantshetty09/GitHub-
   <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/sushantshetty09/sushantshetty09/output/github-contribution-grid-snake-dark.svg">
 </picture>
 
-</div>
+</div> -->
