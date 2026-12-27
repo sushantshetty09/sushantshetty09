@@ -31,7 +31,7 @@
 
 <div align="center">
 
-<a href="https://github-contribution-tree.vercel.app"><img src="https://github-contribution-tree.vercel.app/sushantshetty09" width="100%" alt="My GitHub contribution tree: one branch for each language, with leaves for my commits"></a>
+<a href="https://github-contribution-tree.vercel.app"><img src="https://github-contribution-tree.vercel.app/sushantshetty09?utc=5.5" width="100%" alt="My GitHub contribution tree: one branch for each language, with leaves for my commits"></a>
 
 Each branch is a language I use, and the leaves are my commits. It updates by itself.
 
