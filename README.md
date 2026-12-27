@@ -2,6 +2,7 @@
 <h3 align="center">Full-stack developer and AI builder from India 🇮🇳</h3>
 
 <p align="center">
+  <a href="https://sushantshetty.netlify.app"><img src="https://img.shields.io/badge/Portfolio-3fb950?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/sushant-shetty-083678330"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:sushantshetty09@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=sushantshetty09&label=Profile%20views&color=3fb950&style=flat-square" alt="Profile views">
@@ -14,19 +15,31 @@
 - 💬 Ask me about **full-stack development, AI integration, machine learning or real-time systems**
 - 📫 Reach me at **sushantshetty09@gmail.com**
 
+## 🚀 Featured projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**GitHub Contribution Tree**](https://github.com/sushantshetty09/GitHub-Contribution-Tree)<br>[Live site](https://github-contribution-tree.vercel.app) | Turns anyone's public commits into an animated tree for their profile | Python, JavaScript |
+| [**Waystone**](https://github.com/sushantshetty09/waystone)<br>[Live site](https://astra-flow-frontend-n1tp.onrender.com) | Tracks freight live from a link on the driver's phone, and warns dispatch when a truck stops or runs late | TypeScript, Gemini |
+| [**Scan2Serve**](https://github.com/sushantshetty09/Scan2Serve)<br>[Live site](https://scan2-serve.vercel.app) | QR menus and table ordering for restaurants, with a live kitchen board | React, Firebase |
+| [**Hearing Aid**](https://github.com/sushantshetty09/HearingAid) | Turns an Android phone and headphones into a real-time hearing assistant with noise cancellation | Kotlin |
+| [**Earthworm**](https://github.com/sushantshetty09/earthworm) | Finds plant and fruit diseases from a photo and suggests treatment to farmers | React, Node.js, MongoDB, Gemini |
+
+[See all my repositories](https://github.com/sushantshetty09?tab=repositories)
+
 ## 🌳 My contribution tree
 
 <div align="center">
 
 <a href="https://github-contribution-tree.vercel.app"><img src="https://github-contribution-tree.vercel.app/sushantshetty09" width="100%" alt="My GitHub contribution tree: one branch for each language, with leaves for my commits"></a>
 
-I built this. Each branch is a language I use, and the leaves are my commits.
+Each branch is a language I use, and the leaves are my commits. It updates by itself.
 
 ### [🌱 Grow your own tree](https://github-contribution-tree.vercel.app)
 
 </div>
 
-It's free and there's no sign-in. Type your username on the site, or paste this line into your profile README and change `YOUR-NAME`:
+It's free and there's no sign-in. Type your username on the site and choose **Add to my README**, or paste this line yourself and change `YOUR-NAME`:
 
 ```markdown
 [![My contribution tree](https://github-contribution-tree.vercel.app/YOUR-NAME)](https://github-contribution-tree.vercel.app)
