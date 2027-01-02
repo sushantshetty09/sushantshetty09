@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sushant Shetty</h1>
-<h3 align="center">Full-stack developer and AI builder from India 🇮🇳</h3>
+<h3 align="center">Developer from India 🇮🇳</h3>
 
 <p align="center">
   <!-- <a href="https://sushantshetty.netlify.app"><img src="https://img.shields.io/badge/Portfolio-3fb950?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio"></a> -->
@@ -39,7 +39,7 @@
 It's free and there's no sign-in. Type your username on the site and choose **Add to my README**, or paste this line yourself and change `YOUR-NAME`:
 
 ```markdown
-[![My Gittreely tree](https://sushantshetty09.github.io/gittreely/sushantshetty09)]
+https://sushantshetty09.github.io/gittreely/sushantshetty09
 ```
 
 If you use it, a ⭐ on [the project](https://github.com/sushantshetty09/gittreely) helps other people find it.
